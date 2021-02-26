@@ -5,6 +5,9 @@ In the lower-left corner of the application, the user can set _Start time_ and _
 
 ## Map Component
 In addition to zoom and scroll controls provided by leaflet.js, the map has two custom control buttons, _Intersections_ and _Events_. Which will toggle visibility on/off for intersections and events, respectively.
+
+![Intersection marker, week example](https://github.com/ErikAndersen81/trafficViz/blob/master/wiki/controlcomponent.png)
+
 ### Intersection
 The intersection icons depend on the setting in _Time span_. When set to 'week', the intersection icon will appear as a radial chart with seven slices corresponding to the days of the week.
 
@@ -23,3 +26,5 @@ There are currently three different types of events; tweets by emergency service
 Hovering over icon the with the cursor will display further information depending on the type of event.
 ## Graph component
 The graph component is located in the upper-right corner. Here, a graph for each selected intersection will be displayed. Hovering the cursor over the graph will display details about that specific measurement. There are currently three options for the type of data to show, namely, 'mean', 'median' and 'aggregated'. By default the data showed is aggregated, i.e. the data from each lane in the intersection is summed up instead of showing the data for each lane separately. Selecting the 'mean'/'median' option will show the mean/median calculated on a weekly basis, i.e. the mean of Thursday at 12:00 is the mean of all measurements on Thursdays at 12:00.
+
+![Intersection marker, week example](https://github.com/ErikAndersen81/trafficViz/blob/master/wiki/graphcomponent.png)
