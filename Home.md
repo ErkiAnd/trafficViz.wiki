@@ -7,7 +7,7 @@ In the lower-left corner of the application, the user can set _Start time_ and _
 In addition to zoom and scroll controls provided by leaflet.js, the map has two custom control buttons, _Intersections_ and _Events_. Which will toggle visibility on/off for intersections and events, respectively.
 ### Intersection
 The intersection icons depend on the setting in _Time span_. When set to 'week', the intersection icon will appear as a radial chart with seven slices corresponding to the days of the week. ![Intersection marker, week example](https://ibb.co/HPSC28k)
-When _Time span_ is set to 'day' The radial chart will have 24 slices in two concentric circles of 12 slices each. The slices in the inner circle represent the hours from 00:00 to 12:00, while the slices in the outer circle represent 12:00 to 24:00. ![Intersection marker, 24h example](https://github.com/ErikAndersen81/trafficViz/tree/IADM806/wiki/events.png).
+When _Time span_ is set to 'day' The radial chart will have 24 slices in two concentric circles of 12 slices each. The slices in the inner circle represent the hours from 00:00 to 12:00, while the slices in the outer circle represent 12:00 to 24:00. ![Intersection marker, 24h example](https://github.com/ErikAndersen81/trafficViz/tree/master/wiki/events.png).
 Clicking an intersection marker will display details about it in the graph component.
 ### Events
 There are currently three different types of events; tweets by emergency service 112, railway disturbances, and cultural events. They are marked A, T, and E, respectively.![Different types of events in The Hague](https://ibb.co/BVthJk5). Hovering over icon the with the cursor will display further information depending on the type of event.
